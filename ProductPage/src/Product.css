@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+:root {
+    --red: #D01C28;
+    --grey: #5A5959;
+}
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    margin-left: 160px;
+}
+
+.main h1 {
+    margin: 0;
+    font-size: 5rem; /* Adjust size as needed */
+    font-weight: 800; /* Set to Extra Bold */
+    line-height: 1; /* Adjust line height */
+}
+
+.main p {
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+.bgtxt {
+    align-items: center;
+    font-size: xx-large; /* Consider using a specific size */
+}
+
+button {
+    all: unset;
+    padding: 6px 16px;
+    background: var(--red);
+    height: 32px;
+    color: white;
+    font-weight: 500;
+    border-radius: 4px;
+    border: black 1px solid;
+    cursor: pointer;
+}
+
+.lt {
+    margin-left: 75px;
+    color: black;
+    background: white;
+}
+
+.button {
+    display: flex;
+    margin-top: 16px;
+}
+
+.main img {
+    max-width: 300px;
+    height: auto;
+}
+
+.circle {
+    padding-right: 250px;
+}
+
+.shoe-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.bt {
+    margin-top: 60px;
+}
